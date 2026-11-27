@@ -13,7 +13,7 @@
 #' Defaults to FALSE.
 #' @export
 
-LoadDatasets <- function(path = NULL, include_subfolder = FALSE) {
+LoadDataFromFolder <- function(path = NULL, include_subfolder = FALSE) {
   
   # Setup
   if (!require("pacman")) install.packages("pacman")
