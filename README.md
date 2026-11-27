@@ -50,7 +50,7 @@ Kindly read description in each R function to know parameters to input.
   *	CallAllFunctions
 
 **Batch 2: Load and save data**
-  *	LoadDatasets 
+  *	LoadDataFromFolder 
   *	LoadExcel 
   *	ConvertExcel2RData
   *	SaveAll2RData
