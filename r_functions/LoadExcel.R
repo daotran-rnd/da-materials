@@ -8,7 +8,7 @@
 #' @return Invisibly returns a character vector of the processed sheet names.
 #' @export
 
-LoadExcelSheets <- function(file_path) {
+LoadExcel <- function(file_path) {
   
   # Setup environment
   if (!require("pacman")) install.packages("pacman")
