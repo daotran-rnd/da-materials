@@ -13,9 +13,8 @@ This instruction is designed to call functions in folder r_functions separately.
 ### Step 1️⃣: Run this code in your R script
 ```R
 CallRCraftToolbox <- function(file) {
-  source(
-    sprintf("https://raw.githubusercontent.com/daotran-rnd/da-materials/main/r_functions/%s.R", 
-            sub("\\.R$", "", file, ignore.case = TRUE))) }
+  source(sprintf("https://raw.githubusercontent.com/daotran-rnd/da-materials/main/r_functions/%s.R", 
+         sub("\\.R$", "", file, ignore.case = TRUE))) }
 ```
 ### Step 2️⃣: Add name of a specific function to call it
 
