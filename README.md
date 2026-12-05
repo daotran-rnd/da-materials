@@ -13,16 +13,16 @@ This instruction is designed to call functions in folder r_functions separately.
 ### Step 1️⃣: Run this code in your R script
 ```R
 CallRCraftToolbox <- function(file) {
-  source(paste0(
-    "https://raw.githubusercontent.com/daotran-rnd/da-materials/main/r_functions/",
-    file)) }
+  source(
+    sprintf("https://raw.githubusercontent.com/daotran-rnd/da-materials/main/r_functions/%s.R", 
+            sub("\\.R$", "", file, ignore.case = TRUE))) }
 ```
 ### Step 2️⃣: Add name of a specific function to call it
 
 For example, you want to use function `CreateDateHierarchy()` from this library to add `YYYY-MM` column, here is how to call this function:
 
 ```R
-CallRCraftToolbox("CreateDateHierarchy.R")
+CallRCraftToolbox("CreateDateHierarchy")
 ```
 Now the function `CreateDateHierarchy()` is available in your R environment. 
 
